@@ -49,3 +49,9 @@ Built with **Python**, **Streamlit**, **LangChain**, and the **Groq API** (free 
 ├── requirements.txt  # Python dependencies
 ├── README.md         # Project documentation
 └── .env              # Environment variables (not committed)
+
+Model used - llama-3.1-8b-instant
+
+
+pip install -r requirements.txt
+streamlit run app.py
